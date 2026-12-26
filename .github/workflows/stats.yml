@@ -1,0 +1,45 @@
+
+name: Atualizar estatísticas do GitHub
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Criar pasta
+        run: mkdir -p assets
+
+      - name: Gerar estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=guilhermeB-gomes&show_icons=true&theme=tokyonight&border_radius=12
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gerar linguagens
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=guilhermeB-gomes&layout=compact&theme=tokyonight&langs_count=8&border_radius=12
+          path: assets/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Salvar imagens
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/languages.svg
+          git diff --cached --quiet || git commit -m "Atualizar estatísticas do GitHub"
+          git push
