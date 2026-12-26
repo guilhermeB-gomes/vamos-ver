@@ -161,9 +161,13 @@ Projetos pessoais de animação, personalização de mensagens e compartilhament
 ![Gráfico de atividade de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=guilhermeB-gomes&theme=tokyo-night&hide_border=true&area=true)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermeB-gomes/guilhermeB-gomes/snake-output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermeB-gomes/guilhermeB-gomes/snake-output/github-snake.svg"/>
-  <img alt="Cobrinha animada das minhas contribuições" src="![Cobrinha animada](https://raw.githubusercontent.com/guilhermeB-gomes/vamos-ver/snake-output/github-snake-dark.svg)" width="100%"/>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/guilhermeB-gomes/vamos-ver/snake-output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/guilhermeB-gomes/vamos-ver/snake-output/github-snake.svg"/>
+  <img alt="Cobrinha animada das minhas contribuições"
+    src="https://raw.githubusercontent.com/guilhermeB-gomes/vamos-ver/snake-output/github-snake.svg"
+    width="100%"/>
 </picture>
 
 ---
