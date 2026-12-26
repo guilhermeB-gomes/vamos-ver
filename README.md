@@ -145,12 +145,17 @@ Projetos pessoais de animação, personalização de mensagens e compartilhament
 
 ---
 
-## 📊 GitHub Analytics
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=guilhermeB-gomes&show_icons=true&theme=tokyonight&border_radius=12&include_all_commits=true)
-![Sequência de contribuições](https://streak-stats.demolab.com/?user=guilhermeB-gomes&theme=tokyonight&border_radius=12)
+## 📊 Estatísticas do GitHub
 
-![Linguagens utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermeB-gomes&layout=compact&theme=tokyonight&border_radius=12&langs_count=8)
+<div align="center">
+
+![Estatísticas do GitHub](./assets/stats.svg)
+
+![Linguagens utilizadas](./assets/languages.svg)
+
+</div>
+
 
 ## 🏆 GitHub Trophies
 
