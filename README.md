@@ -157,13 +157,22 @@ Projetos pessoais de animação, personalização de mensagens e compartilhament
 </div>
 
 
+
 ## 🏆 GitHub Trophies
 
-![Troféus do GitHub](https://github-profile-trophy.vercel.app/?username=guilhermeB-gomes&theme=tokyonight&no-frame=true&margin-w=10&column=4)
+<div align="center">
+
+![Troféus do GitHub](./assets/trophy.svg)
+
+</div>
 
 ## 📈 Atividade de contribuições
 
-![Gráfico de atividade de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=guilhermeB-gomes&theme=tokyo-night&hide_border=true&area=true)
+<div align="center">
+
+![Gráfico de atividades](./assets/activity-graph.svg)
+
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
