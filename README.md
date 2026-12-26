@@ -16,12 +16,16 @@ Tenho interesse em construir aplicações web, APIs REST, soluções de automaç
 
 Aberto a oportunidades: Desenvolvimento de Software Júnior · Backend · Full Stack · Suporte e Infraestrutura de TI · IA e Automação
 🛠️ Tech Stack
-Área	Tecnologias
-Linguagens	"<img src=""https://skillicons.dev/icons?i=js,ts,java,php,python,c&amp;theme=dark"" alt=""JavaScript, TypeScript, Java, PHP, Python e C""/>"
-Frontend	"<img src=""https://skillicons.dev/icons?i=html,css,angular,bootstrap,react,nextjs&amp;theme=dark"" alt=""HTML, CSS, Angular, Bootstrap, React e Next.js""/>"
-Backend	"<img src=""https://skillicons.dev/icons?i=nodejs,express,laravel,spring&amp;theme=dark"" alt=""Node.js, Express, Laravel e Spring""/>"
-Banco de dados	"<img src=""https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&amp;theme=dark"" alt=""PostgreSQL, MySQL, MongoDB e Firebase""/>"
-Cloud e ferramentas	"<img src=""https://skillicons.dev/icons?i=aws,git,github,linux,postman,vscode,figma&amp;theme=dark"" alt=""AWS, Git, GitHub, Linux, Postman, VS Code e Figma""/>"
+Linguagens
+
+Frontend
+
+Backend
+
+Banco de dados
+
+Cloud e ferramentas
+
 Experiência com Angular em projetos acadêmicos, APIs com Node.js e Express, aplicações Java/Spring Boot e bancos relacionais. Conhecimentos básicos em Python, AWS (EC2, S3, RDS) e Power BI.
 🚀 Projetos em destaque
 <details open>
